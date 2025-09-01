@@ -1,0 +1,13 @@
+# Object dosyaları
+*.o
+
+# Derlenmiş executable dosyaları
+client
+server
+
+# XDR veya otomatik üretilmiş dosyalar
+*.x
+
+# Geçici veya yedek dosyalar
+*~
+*.swp
